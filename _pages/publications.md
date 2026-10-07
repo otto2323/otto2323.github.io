@@ -16,12 +16,12 @@ sitemap: true
 
 ## Working papers
 
-- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Religious Identification](https://osf.io/preprints/osf/b6yzv_v2), *Under Review*
+- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Religious Identification](https://osf.io/preprints/osf/b6yzv_v2), *Accepted, Journal of Ethnic and Migration Studies*
 
 - Turkoglu, Oguzhan; Canavan, Miceal and, **Suntay, Osman**. The polarizing effect of attacks against minorities, *Under Review*
 
 ## In progress
-
+- Interstate Conflict Threat and Perceived Minority Belonging (with Constantin Ruhe)
 - Political Engagement of Muslims at Home and Abroad: The Role of Discrimination and Education *(with Sigrid Rossteutscher and Constantin Ruhe)*
 
 
