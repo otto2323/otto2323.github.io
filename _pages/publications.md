@@ -13,11 +13,10 @@ sitemap: true
 - **Suntay, Osman.** [Religious Elites, (Non)Politicization, and Intergroup Attitudes among Muslim Immigrants in Germany](https://www.journals.uchicago.edu/doi/10.1086/740724), *Journal of Politics*, 2026
 
 - **Suntay, Osman** and Ruhe, Constantin. [How education shapes divergent identity responses to discrimination: Experimental and observational evidence from Muslim immigrants in Germany](https://doi.org/10.1111/pops.70166), *Political Psychology*, 2026
+  
+- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Muslim religious identification] (https://doi.org/10.1080/1369183X.2026.2747508), *Journal of Ethnic and Migration Studies*, 2026
 
 ## Working papers
-
-- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Religious Identification](https://osf.io/preprints/osf/b6yzv_v2), *Accepted, Journal of Ethnic and Migration Studies*
-
 - Turkoglu, Oguzhan; Canavan, Miceal and, **Suntay, Osman**. The polarizing effect of attacks against minorities, *Under Review*
 
 ## In progress
