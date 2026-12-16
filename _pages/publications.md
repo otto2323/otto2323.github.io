@@ -14,7 +14,7 @@ sitemap: true
 
 - **Suntay, Osman** and Ruhe, Constantin. [How education shapes divergent identity responses to discrimination: Experimental and observational evidence from Muslim immigrants in Germany](https://doi.org/10.1111/pops.70166), *Political Psychology*, 2026
   
-- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Muslim religious identification] (https://doi.org/10.1080/1369183X.2026.2747508), *Journal of Ethnic and Migration Studies*, 2026
+- Ruhe, Constantin; **Suntay, Osman**; Castelli, Leonard; Rossteutscher, Sigrid; and Traunmüller, Richard. [Extremist Violence, Discrimination, and Muslim religious identification](https://doi.org/10.1080/1369183X.2026.2747508), *Journal of Ethnic and Migration Studies*, 2026
 
 ## Working papers
 - Turkoglu, Oguzhan; Canavan, Miceal and, **Suntay, Osman**. The polarizing effect of attacks against minorities, *Under Review*
