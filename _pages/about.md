@@ -13,7 +13,7 @@ Thank you for your visit! I am a postdoctoral researcher at the Chair of Empiric
 
 My research seeks to understand the mechanisms that improve intergroup relations, particularly through social identity. Rather than viewing identity only as a sense of belonging, I examine how individuals define and make meaning of their identity, and how these processes are influenced by political actors (e.g., governments, religious/political elites) and political developments.
 
-My work examines how government policies, elites, education, and  different types of political violence shape identity, intergroup relations, and political participation. To do so, I combine large-scale surveys with experimental and quasi-experimental designs. My research has been published in the *Journal of Politics*, *Comparative Political Studies*, and *Political Psychology*.
+My work examines how government policies, elites, education, and  different types of political violence shape identity, intergroup relations, and political participation. To do so, I combine large-scale surveys with experimental and quasi-experimental designs. My research has been published in the *Journal of Politics*, *Comparative Political Studies*,*Political Psychology*, and *Journal of Ethnic and Migration Studies*.
 
 
 A list of my publications, working papers, and current projects is available under [Research and Publications](/publications/) section.
